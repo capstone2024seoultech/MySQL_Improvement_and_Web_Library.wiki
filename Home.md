@@ -1,6 +1,6 @@
 # Meeting Log
 
-[meeting log 1](https://github.com/capstone2024seoultech/MySQL_Improvement_and_Web_Library/wiki/Meeting-Log-1 "")
+[Meeting Log 1](https://github.com/capstone2024seoultech/MySQL_Improvement_and_Web_Library/wiki/Meeting-Log-1 "")
 
 # Document
 
