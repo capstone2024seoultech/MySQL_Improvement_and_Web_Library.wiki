@@ -1,6 +1,7 @@
-#Meeting Log
+# Meeting Log
 
-#Document
+# Document
 
-#Reference
-[Git 컨벤](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Git-reference-link "깃")
+# Reference
+
+[Git 컨벤션](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Git-reference-link "깃")
